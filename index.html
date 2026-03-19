@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entertainment Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Entertainment Hub</h1>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search for a movie, TV show...">
+      <button id="searchBtn">Search</button>
+    </div>
+    <div class="category-filters">
+  <button class="category-btn active" data-type="movie">Movies</button>
+  <button class="category-btn" data-type="tv">TV Shows</button>
+  <button class="category-btn" data-type="favorites">Favorites</button>
+</div>
+    <button id="themeToggle">Toggle Dark/Light</button>
+  </header>
+
+  <main>
+    <div class="movies-grid" id="moviesGrid">
+      <!-- Movie cards -->
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button id="closeModal">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

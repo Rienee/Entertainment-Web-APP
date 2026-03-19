@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #f4f7fd;
+  color: #000;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #635fc7;
+  color: white;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.search-container input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  width: 200px;
+}
+
+.search-container button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #00ffff;
+  color: #000;
+  cursor: pointer;
+}
+
+#themeToggle {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #fff;
+  color: #635fc7;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.movie-card {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.movie-card img {
+  width: 100%;
+  display: block;
+}
+
+.movie-card h3 {
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right:0;
+  bottom: 0;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+}
+
+.modal button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  background: none;
+}
+
+/* Dark mode */
+body.dark {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+body.dark header {
+  background-color: #2b2c37;
+}
+
+body.dark #themeToggle {
+  background-color: #635fc7;
+  color: #fff;
+}
+
+body.dark .movie-card {
+  background-color: #2b2c37;
+  color: #fff;
+}
+
+.category-filters {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #00ffff;
+  color: #000;
+  transition: background 0.2s;
+}
+
+.category-btn:hover {
+  background-color: #63e0ff;
+}
+
+.category-btn.active {
+  background-color: #fff;
+  color: #635fc7;
+}
